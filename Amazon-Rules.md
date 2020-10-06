@@ -1,1 +1,1 @@
-[AWS01]
+[AWS01](wiki/AWS01)
