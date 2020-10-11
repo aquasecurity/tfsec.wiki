@@ -1,6 +1,3 @@
-
-# Checks - aws
-
 The aws checks listed below have been implemented, for more information about each check, see the wiki link provided.
 
 | Code  | Description | Wiki link |

@@ -1,6 +1,3 @@
-
-# Checks - general
-
 The general checks listed below have been implemented, for more information about each check, see the wiki link provided.
 
 | Code  | Description | Wiki link |
